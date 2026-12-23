@@ -11,5 +11,5 @@ echo ""
 echo "==> 2. Estimate credits for a 4s 720p video (no charge)"
 curl -sS -X POST "$API/models/estimate" \
   -H "Content-Type: application/json" \
-  -d '{"model_id":"video/v41","resolution":"720p","duration_sec":4,"aspect_ratio":"16:9"}'
+  -d '{"model_id":"video/v02","resolution":"720p","duration_sec":4,"aspect_ratio":"16:9"}'
 echo ""
